@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+ul li {
+  list-style-type: "👌";
+}
+.done {
+  text-decoration: line-through;
+}
+.icons{
+  font-size: 1.5rem;
+  
+
+}
